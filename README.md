@@ -1,6 +1,6 @@
 # TP7 Spring AI : Microservices « Calculatrice » agentiques (MCP + Groq)
 
-Architecture MicroServices, MPSRCC1, FSS. Étudiant(e) : [Prénom Nom]. Suite des TP5 et TP6.
+Architecture MicroServices, MPSRCC1, FSS. Étudiant(e) : [Fatma Cherif]. Suite des TP5 et TP6.
 
 ## Description
 `calcul-service` et `historique-service` sont des serveurs MCP (`POST /mcp`, outils `@McpTool`), en plus de leur

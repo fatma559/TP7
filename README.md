@@ -55,11 +55,8 @@ Observations :
 
 ![dialogue](captures/03-dialogue.png)
 
-**4. Consoles : traces `MCP somme`, `MCP produit`, `MCP division` (calcul-service) et `MCP enregistrerOperation` (historique-service)**
 
-![consoles](captures/04-consoles.png)
-
-**5. Mémoire (test 9) et hors sujet (test 10)**
+**4. Mémoire (test 9) et hors sujet (test 10)**
 
 ![memoire](captures/05-memoire-horssujet.png)
 
